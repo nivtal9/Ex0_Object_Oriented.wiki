@@ -4,7 +4,7 @@
  * 2. Finding a numerical value between two values (currently support root only f(x)=0).
  * 3. Derivative 
 
-**setters and getters and toString are not described in this page but excist in this class**
+**setters and getters and toString and Iteration Methods are not described in this page but excist in this class**
 # Methods
 ## Constructors and Copy:
 ### Polynom()

@@ -59,9 +59,9 @@ Multiply this Polynom by Polynom p1
 assuming (f(x0)*f(x1)<=0, returns f(x2) such that:	
 
 
-*(i) x0<=x2<=x2 & 
+*  (i) x0<=x2<=x2 & 
 
-*(ii) {f(x2)<eps
+*  (ii) {f(x2)<eps
 ### substract(Polynom_able p1)
 Subtract p1 from this Polynom
      

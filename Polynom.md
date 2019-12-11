@@ -16,7 +16,8 @@ init a Polynom from a String such as:
      
 * @param s: is a string represents a Polynom
 ## copy()
-
+create a deep copy of this Polynom
+     * @return a deeply copy of our Polynom
 ## Arithmetic Methods:
 ### add(Monom m1)
 
@@ -52,7 +53,7 @@ assuming (f(x0)*f(x1)<=0, returns f(x2) such that:
 *(i) x0<=x2<=x2 & 
 *(ii) {f(x2)<eps
 ### substract(Polynom_able p1)
-     * Subtract p1 from this Polynom
+Subtract p1 from this Polynom
      * @param p1 a given Polynom that will be substracted from our Polynom
 ## Private Methods:
 ### Org()
